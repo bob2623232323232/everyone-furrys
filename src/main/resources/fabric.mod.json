@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "furry",
+  "version": "1.0.0",
+  "name": "SixBell Furry",
+  "description": "Ears and tails for everyone, with an editor and server sync.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.sixbell.furry.FurryMod"],
+    "client": ["dev.sixbell.furry.FurryClient"]
+  },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
